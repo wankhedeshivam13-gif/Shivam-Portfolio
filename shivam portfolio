@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivam Wankhede | Digital Marketing Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif;}
+    body {background: #f9f9f9; color: #333; line-height: 1.6;}
+    header {background: linear-gradient(135deg, #4f46e5, #9333ea); color: #fff; padding: 60px 20px; text-align: center;}
+    header h1 {font-size: 2.5rem; margin-bottom: 10px;}
+    header p {font-size: 1.2rem; margin-bottom: 20px;}
+    .btn {background: #fff; color: #4f46e5; padding: 10px 20px; text-decoration: none; font-weight: 600; border-radius: 25px; transition: 0.3s;}
+    .btn:hover {background: #4f46e5; color: #fff;}
+    section {padding: 60px 20px; max-width: 1100px; margin: auto;}
+    h2 {text-align: center; margin-bottom: 40px; font-size: 2rem; color: #4f46e5;}
+    .services, .portfolio {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;}
+    .card {background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; transition: 0.3s;}
+    .card:hover {transform: translateY(-5px);}
+    .card h3 {margin-bottom: 10px; color: #9333ea;}
+    .contact {text-align: center;}
+    .contact a {display: inline-block; margin: 10px; color: #4f46e5; text-decoration: none; font-weight: 600;}
+    footer {background: #4f46e5; color: #fff; text-align: center; padding: 20px; margin-top: 40px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm Shivam Wankhede</h1>
+    <p>I help brands grow with SEO, Social Media & Ads</p>
+    <a href="#portfolio" class="btn">See My Work</a>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      I'm a Digital Marketing specialist passionate about helping businesses build their online presence,
+      boost engagement, and increase conversions. With expertise in SEO, paid ads, and social media strategy,
+      I create campaigns that deliver real results.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="services">
+      <div class="card"><h3>SEO Optimization</h3><p>Improve your search rankings and drive organic traffic with modern SEO techniques.</p></div>
+      <div class="card"><h3>Social Media Marketing</h3><p>Create engaging content and strategies that boost brand awareness and followers.</p></div>
+      <div class="card"><h3>Paid Advertising</h3><p>Maximize ROI with Google Ads, Facebook Ads, and targeted campaigns.</p></div>
+      <div class="card"><h3>Content Marketing</h3><p>Build trust and authority through compelling blogs, videos, and copywriting.</p></div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>My Work</h2>
+    <div class="portfolio">
+      <div class="card"><h3>SEO Case Study</h3><p>Boosted client’s traffic by 200% in 3 months with on-page and off-page SEO.</p></div>
+      <div class="card"><h3>Social Media Growth</h3><p>Increased Instagram followers from 2K to 15K with targeted campaigns.</p></div>
+      <div class="card"><h3>Ad Campaign</h3><p>Achieved 5x ROI on Facebook ads for an e-commerce brand.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:wankhedeshivam13@gmail.com">wankhedeshivam13@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/shivam-wankhede-6192b1226/" target="_blank">linkedin.com/in/shivam-wankhede-6192b1226</a></p>
+      <p>WhatsApp: <a href="https://wa.me/918956732588" target="_blank">Chat on WhatsApp</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Shivam Wankhede | Digital Marketing Portfolio</p>
+  </footer>
+</body>
+</html>
